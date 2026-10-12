@@ -1,24 +1,31 @@
 {
-  "versionCode": 408966,
-  "versionName": "2026.10.12-00.06",
-  "size": 177375417,
-  "sha256": "63c3435a415d4807b7fd6da4b25f41c6358a171e93be6d0098bd3eea86f06cb2",
-  "notes": "Le hamster de chaque enfant (plugin hamster 1.0.0) et les étoiles gagnées en travaillant",
+  "versionCode": 408988,
+  "versionName": "2026.10.12-00.28",
+  "size": 177428957,
+  "sha256": "ff00278a1c9325c68ae53a65a4561156ad65ef7b8e22ef86b7574f2679f5576d",
+  "notes": "Devoirs de la semaine : feuille de l'école (photo ou PDF du site), Ma semaine, vérification de chaque devoir, poésie récitée, étoiles + hamster 1.0.1",
   "patches": [
     {
+      "from": 408966,
+      "file": "patches/408966-408988.nvp",
+      "size": 1856872,
+      "sha256": "422500e2114ea549da96da686d59070be07a5adb823cd9957601db20177572c0",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v408988/408966-408988.nvp"
+    },
+    {
       "from": 403192,
-      "file": "patches/403192-408966.nvp",
-      "size": 1587936,
-      "sha256": "ac77126011a7fcd3e297a303ec4d89e4d77353bbb44592d81b0af8d82050c0c3",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v408966/403192-408966.nvp"
+      "file": "patches/403192-408988.nvp",
+      "size": 1856620,
+      "sha256": "ffeb9a95c0b596f81cd4a226fa301de0fe9e332baa851e2fb502f4d23a006f8b",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v408988/403192-408988.nvp"
     },
     {
       "from": 403043,
-      "file": "patches/403043-408966.nvp",
-      "size": 1801838,
-      "sha256": "28e7e953eff46b7112159ceadd9cc2674e22a486046fa1baa9fbc035ca0ff4ab",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v408966/403043-408966.nvp"
+      "file": "patches/403043-408988.nvp",
+      "size": 1856872,
+      "sha256": "b4a8e44978b3b54f92abd7c5ad89dffe1bb3f71276ccfade981a57dff5df2431",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v408988/403043-408988.nvp"
     }
   ],
-  "apkUrl": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v408966/nova.apk"
+  "apkUrl": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v408988/nova.apk"
 }
