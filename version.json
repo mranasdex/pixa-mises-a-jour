@@ -1,45 +1,24 @@
 {
-  "versionCode": 403192,
-  "versionName": "2026.10.07-23.52",
-  "size": 177349425,
-  "sha256": "71f865fd58ec2b00b647d133b68f7cff2adcab04b3739962096d7a23725dd4b1",
-  "notes": "Pixa plus naturelle : nouvelle personnalité, première phrase dite pendant que l'IA écrit la suite",
+  "versionCode": 408966,
+  "versionName": "2026.10.12-00.06",
+  "size": 177375417,
+  "sha256": "63c3435a415d4807b7fd6da4b25f41c6358a171e93be6d0098bd3eea86f06cb2",
+  "notes": "Le hamster de chaque enfant (plugin hamster 1.0.0) et les étoiles gagnées en travaillant",
   "patches": [
     {
+      "from": 403192,
+      "file": "patches/403192-408966.nvp",
+      "size": 1587936,
+      "sha256": "ac77126011a7fcd3e297a303ec4d89e4d77353bbb44592d81b0af8d82050c0c3",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v408966/403192-408966.nvp"
+    },
+    {
       "from": 403043,
-      "file": "patches/403043-403192.nvp",
-      "size": 1778559,
-      "sha256": "8d0f4c96d35a1becf46e4262af0ee6c582813cf0f03d65ea1c7842e6ecf5114a",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v403192/403043-403192.nvp"
-    },
-    {
-      "from": 403033,
-      "file": "patches/403033-403192.nvp",
-      "size": 1778554,
-      "sha256": "7b293f8d724a25747d5339c7ee6a5c276aa31da0cade9eff238df65f0837d961",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v403192/403033-403192.nvp"
-    },
-    {
-      "from": 402994,
-      "file": "patches/402994-403192.nvp",
-      "size": 1607248,
-      "sha256": "615d869a1fe8431577dd16778cc609dc638818a8fdd43e30af1b07eb1836c7f1",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v403192/402994-403192.nvp"
-    },
-    {
-      "from": 402982,
-      "file": "patches/402982-403192.nvp",
-      "size": 1778560,
-      "sha256": "7cc2e42fc3b409656e03e22c1bda413ea5dd6bc2e7037e4db02b0fa886258fad",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v403192/402982-403192.nvp"
-    },
-    {
-      "from": 402974,
-      "file": "patches/402974-403192.nvp",
-      "size": 1778317,
-      "sha256": "202a9210d7234416638528991920858325bc34f81a1ed8acac3e86d1b61948b8",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v403192/402974-403192.nvp"
+      "file": "patches/403043-408966.nvp",
+      "size": 1801838,
+      "sha256": "28e7e953eff46b7112159ceadd9cc2674e22a486046fa1baa9fbc035ca0ff4ab",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v408966/403043-408966.nvp"
     }
   ],
-  "apkUrl": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v403192/nova.apk"
+  "apkUrl": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v408966/nova.apk"
 }
