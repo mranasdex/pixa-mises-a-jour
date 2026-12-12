@@ -1,45 +1,45 @@
 {
-  "versionCode": 496917,
-  "versionName": "2026.12.12-01.57",
-  "size": 177432493,
-  "sha256": "b5f4937109b675b597729f2fd08bfc79e97144098937c32ce385b62cde7da287",
-  "notes": "Vérification des devoirs : « non fait » compté comme pas fait",
+  "versionCode": 496930,
+  "versionName": "2026.12.12-02.10",
+  "size": 177432545,
+  "sha256": "574f081f92c0b19fb3532d43bc3572b9855de81dab8c0c9aa9b1d6328680c2b0",
+  "notes": "Français : verbes en -cer, mot coquille",
   "patches": [
     {
+      "from": 496917,
+      "file": "patches/496917-496930.nvp",
+      "size": 1813605,
+      "sha256": "3b2c77dff304c20bffc0581105d777e8671c5396c5180822b0c57e1611291646",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496930/496917-496930.nvp"
+    },
+    {
       "from": 496906,
-      "file": "patches/496906-496917.nvp",
-      "size": 1813630,
-      "sha256": "cc28a1ecf495613e7c50250eb7d02e0acd6a3cb63da0dec0b9303ff2b60900f2",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/496906-496917.nvp"
+      "file": "patches/496906-496930.nvp",
+      "size": 1813604,
+      "sha256": "bf2e2dc5d62b0639ef64fc49b4af2464a7a01ae5e917f814ec705c7e5e35e0c3",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496930/496906-496930.nvp"
     },
     {
       "from": 409655,
-      "file": "patches/409655-496917.nvp",
-      "size": 1642913,
-      "sha256": "d3d607ba318edd99ec1ea31b4a93b5015bedffa8e809e3a4089de8b9793209bd",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/409655-496917.nvp"
+      "file": "patches/409655-496930.nvp",
+      "size": 1813611,
+      "sha256": "0d542d8cfe371d51bda094127b1f8b72fd0618b2b31748dea01f383535d93c8e",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496930/409655-496930.nvp"
     },
     {
       "from": 408988,
-      "file": "patches/408988-496917.nvp",
-      "size": 1813391,
-      "sha256": "336bc05f9208a860507ec76dd09f96425981f3a59727c16e26609907bb329c40",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/408988-496917.nvp"
+      "file": "patches/408988-496930.nvp",
+      "size": 1813614,
+      "sha256": "bcfd836647512b59716e9c04ae442fc26a1da85e2c652d733bdfebdff942a219",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496930/408988-496930.nvp"
     },
     {
       "from": 408966,
-      "file": "patches/408966-496917.nvp",
-      "size": 1861850,
-      "sha256": "1eccb9e7f63d9bda3ffde54ae9289e292d39f0ec3039b12803a5eb468b63505d",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/408966-496917.nvp"
-    },
-    {
-      "from": 403192,
-      "file": "patches/403192-496917.nvp",
-      "size": 1861610,
-      "sha256": "6b82053ccf98956a1015a8f4b9d6c9b82cf0d219402e8268deaa2530104853ab",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/403192-496917.nvp"
+      "file": "patches/408966-496930.nvp",
+      "size": 1861837,
+      "sha256": "e9baa47efa7cdedcafe0568619c98f23963de4fe33a5e7b76e42bd2e4ad32a47",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496930/408966-496930.nvp"
     }
   ],
-  "apkUrl": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/nova.apk"
+  "apkUrl": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496930/nova.apk"
 }
