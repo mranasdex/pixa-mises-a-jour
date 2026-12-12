@@ -1,45 +1,45 @@
 {
-  "versionCode": 496938,
-  "versionName": "2026.12.12-02.18",
-  "size": 177432537,
-  "sha256": "73052f4077a7de5239b7c2be234fdba3660b3ed6d3aa8ce3186c2d79f1984445",
-  "notes": "Vérification des devoirs : une seule lecture des notes",
+  "versionCode": 496958,
+  "versionName": "2026.12.12-02.38",
+  "size": 177437653,
+  "sha256": "2a703047ef7456212391cb7d7c8ed533df99c7d3be4d98d9012c08b1bee64d8e",
+  "notes": "Audit d'Instinct, lot 1 : cours réparés, arrête, sans voix, micro, jeux caméra, morpion",
   "patches": [
     {
+      "from": 496938,
+      "file": "patches/496938-496958.nvp",
+      "size": 1947192,
+      "sha256": "197548e18141b810e16a381987b8e1c5adc2b564718d07abb043d2b3f0a0d0eb",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496958/496938-496958.nvp"
+    },
+    {
       "from": 496930,
-      "file": "patches/496930-496938.nvp",
-      "size": 1813150,
-      "sha256": "36ef08077bb504f4e3a5a1251fb157570b377e47948c44f984f5e61a9cde7c8e",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496938/496930-496938.nvp"
+      "file": "patches/496930-496958.nvp",
+      "size": 1947193,
+      "sha256": "ff49dd04b610fe06afc32d6285f8b0956302741b53efeaafb00ce469ccdbb6bb",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496958/496930-496958.nvp"
     },
     {
       "from": 496917,
-      "file": "patches/496917-496938.nvp",
-      "size": 1812901,
-      "sha256": "6aaedf26ddd77d1d0c95d69aacf1db58f9dba2fe55be32568a3214c674d40536",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496938/496917-496938.nvp"
+      "file": "patches/496917-496958.nvp",
+      "size": 1776294,
+      "sha256": "9daca5546bb4a77db7a7a8e67aeaa2083e83e3c4058ae882a8e72c8f6c96aa46",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496958/496917-496958.nvp"
     },
     {
       "from": 496906,
-      "file": "patches/496906-496938.nvp",
-      "size": 1813150,
-      "sha256": "543ed5bd0f3cd38edd179cc90a7d59f443fc8dd25072b8e4de8434048b29b672",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496938/496906-496938.nvp"
+      "file": "patches/496906-496958.nvp",
+      "size": 1946948,
+      "sha256": "8e7feb66559ddf24fd01c676e0cab1b4bb299f741900afe2fbabc94f3164caff",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496958/496906-496958.nvp"
     },
     {
       "from": 409655,
-      "file": "patches/409655-496938.nvp",
-      "size": 1812900,
-      "sha256": "dd88ae3a5dbcf9e8349a250ba55bd7ee977ce8a2859997e5c967f63d173abad9",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496938/409655-496938.nvp"
-    },
-    {
-      "from": 408988,
-      "file": "patches/408988-496938.nvp",
-      "size": 1812901,
-      "sha256": "d0db30c8d3e5ced09ef260919df1b60de2182b21b0a122d74b902de809858e25",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496938/408988-496938.nvp"
+      "file": "patches/409655-496958.nvp",
+      "size": 1776294,
+      "sha256": "13d67fa6955cc6950413acc283837573cb14ae730df0aa5ad05bc1e06821d2c4",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496958/409655-496958.nvp"
     }
   ],
-  "apkUrl": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496938/nova.apk"
+  "apkUrl": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496958/nova.apk"
 }
