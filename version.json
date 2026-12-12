@@ -1,45 +1,45 @@
 {
-  "versionCode": 496906,
-  "versionName": "2026.12.12-01.46",
-  "size": 177432169,
-  "sha256": "d8ccd62281d48d376589ba47c3553a2dfccef7c18650cdfbcbf284502e7c2036",
-  "notes": "Corrections relecture Instinct : jeux (chifoumi, Jacques a dit, statues, morpion), vérification des devoirs, programme du jour",
+  "versionCode": 496917,
+  "versionName": "2026.12.12-01.57",
+  "size": 177432493,
+  "sha256": "b5f4937109b675b597729f2fd08bfc79e97144098937c32ce385b62cde7da287",
+  "notes": "Vérification des devoirs : « non fait » compté comme pas fait",
   "patches": [
     {
+      "from": 496906,
+      "file": "patches/496906-496917.nvp",
+      "size": 1813630,
+      "sha256": "cc28a1ecf495613e7c50250eb7d02e0acd6a3cb63da0dec0b9303ff2b60900f2",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/496906-496917.nvp"
+    },
+    {
       "from": 409655,
-      "file": "patches/409655-496906.nvp",
-      "size": 1813749,
-      "sha256": "f971a98bf732f7fc7ee8a09f0fe3abd1522e4cb435b14277eb157997442b073f",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496906/409655-496906.nvp"
+      "file": "patches/409655-496917.nvp",
+      "size": 1642913,
+      "sha256": "d3d607ba318edd99ec1ea31b4a93b5015bedffa8e809e3a4089de8b9793209bd",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/409655-496917.nvp"
     },
     {
       "from": 408988,
-      "file": "patches/408988-496906.nvp",
-      "size": 1643185,
-      "sha256": "44f94d0a512c98dff0bb9eee75b618cb91409521de305edf9faca358b63180c6",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496906/408988-496906.nvp"
+      "file": "patches/408988-496917.nvp",
+      "size": 1813391,
+      "sha256": "336bc05f9208a860507ec76dd09f96425981f3a59727c16e26609907bb329c40",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/408988-496917.nvp"
     },
     {
       "from": 408966,
-      "file": "patches/408966-496906.nvp",
-      "size": 1861721,
-      "sha256": "47fac3df5c496cf586ae0a2a446c918c41a9c51516dfb1738f900f05921c45b8",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496906/408966-496906.nvp"
+      "file": "patches/408966-496917.nvp",
+      "size": 1861850,
+      "sha256": "1eccb9e7f63d9bda3ffde54ae9289e292d39f0ec3039b12803a5eb468b63505d",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/408966-496917.nvp"
     },
     {
       "from": 403192,
-      "file": "patches/403192-496906.nvp",
-      "size": 1861976,
-      "sha256": "d11ed9ae0e1f863c4c37b2d7135503740427084a3d3890285dc2cdd1f77780e2",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496906/403192-496906.nvp"
-    },
-    {
-      "from": 403043,
-      "file": "patches/403043-496906.nvp",
-      "size": 1861722,
-      "sha256": "0107cc59a26ee498203ac6a52fe4fd617f636b101917b2b3ad8f0e684e3cdd2c",
-      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496906/403043-496906.nvp"
+      "file": "patches/403192-496917.nvp",
+      "size": 1861610,
+      "sha256": "6b82053ccf98956a1015a8f4b9d6c9b82cf0d219402e8268deaa2530104853ab",
+      "url": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/403192-496917.nvp"
     }
   ],
-  "apkUrl": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496906/nova.apk"
+  "apkUrl": "https://github.com/mranasdex/pixa-mises-a-jour/releases/download/v496917/nova.apk"
 }
